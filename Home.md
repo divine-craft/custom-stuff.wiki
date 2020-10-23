@@ -1,4 +1,4 @@
-# About CustomStuff
+# CustomStuff
 
 CustomStuff is an API providing generic interfaces for implementing custom functionality in Paper-powered Minecraft servers.
 
