@@ -1,0 +1,1 @@
+Sponsored by [DivineCraft](https://divinecraft.ru/)
