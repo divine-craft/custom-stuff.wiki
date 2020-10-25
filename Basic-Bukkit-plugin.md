@@ -39,4 +39,4 @@ server.getServicesManager().load(CustomStuff.class);
 
 where `server` is the the running server's instance (for example the one returned by `Plugin#getServer()`).
 
-> Note that `load(CustomStuff.class)` will return null if CustomStuff has not yet been initialized.
+> Note that `load(CustomStuff.class)` will return `null` if CustomStuff has not yet been initialized.
